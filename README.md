@@ -1,14 +1,12 @@
 
 
-# Hi, I'm Sethapong 👋
+# Hi, I'm Sethapong
 
 ### Computer Science Student | Aspiring Software Developer
 
 I'm a Computer Science student at Kasetsart University interested in Software Development, Backend Engineering, and DevOps.
 
-I enjoy building applications, exploring new technologies, and solving problems through code.
-
-Currently looking for a **Software Development Internship** to gain real-world experience and improve my development skills.
+I enjoy building applications, exploring new technologies, and solving problems through code
 
 ---
 
