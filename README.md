@@ -10,6 +10,8 @@ I enjoy building applications, exploring new technologies, and solving problems 
 
 ---
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true)
+
 ### Languages
 
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
@@ -75,4 +77,5 @@ A cooperative management system designed to support member, savings, and loan ma
 - Project Manager
 - DevOps and Containerization
 - PHP and Web Service
+
 
